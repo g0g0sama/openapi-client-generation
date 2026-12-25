@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>First API client</title>
+  </head>
+  <body>
+    <main>
+      <h1>Greeting API</h1>
+      <form id="greeting-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" value="Ada" required maxlength="50" />
+        <button type="submit">Get greeting</button>
+      </form>
+      <p id="result" role="status"></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

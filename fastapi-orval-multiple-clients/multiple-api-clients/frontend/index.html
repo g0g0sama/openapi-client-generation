@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multiple API clients</title>
+  </head>
+  <body>
+    <main>
+      <h1>Greeting API</h1>
+      <form id="greeting-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" value="Ada" required maxlength="50" />
+        <button type="submit">Get greeting</button>
+      </form>
+      <p id="result" role="status"></p>
+
+      <h2>Weather API</h2>
+      <button id="weather-button" type="button">Get Ankara weather</button>
+      <p id="weather-result" role="status"></p>
+      <small>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0).</small>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+[project]
+name = "first-api-backend"
+version = "0.1.0"
+description = "A FastAPI example of frontend and backend API client generation."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "httpx>=0.28,<0.29",
+    "open-meteo-client",
+]
+
+[tool.uv.sources]
+open-meteo-client = { path = "generated/open-meteo-client", editable = true }
